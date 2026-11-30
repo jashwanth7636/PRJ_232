@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,6 +8,7 @@
     <link rel="stylesheet" href="css/industrial.css">
     <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚡</text></svg>">
 </head>
+
 <body class="chat-app-body">
 
     <!-- THREE-PANEL CHATGPT-STYLE WORKSPACE (100% Viewport Height) -->
@@ -14,7 +16,7 @@
 
         <!-- PANEL A: MAIN APPLICATION NAVIGATION SIDEBAR -->
         <aside class="panel-a-nav" id="panel-a-nav">
-            
+
             <!-- Brand Header -->
             <a href="index.html" class="panel-a-brand" title="VoltSage AI Operations Dashboard">
                 <div class="brand-icon">⚡</div>
@@ -27,11 +29,11 @@
                 </div>
             </a>
 
-            <!-- Prominent Orange New Chat Button -->
+            <!-- Prominent Orange Additional Chat Button -->
             <div class="panel-a-action">
                 <button type="button" class="panel-a-new-chat-btn" id="new-chat-btn" onclick="startNewChat()">
                     <span style="font-size: 16px; line-height: 1;">+</span>
-                    <span>New Chat</span>
+                    <span>different chat</span>
                 </button>
             </div>
 
@@ -93,7 +95,7 @@
 
         <!-- PANEL B: CONVERSATION HISTORY SIDEBAR -->
         <aside class="panel-b-history" id="panel-b-history">
-            
+
             <!-- History Header & Search -->
             <div class="panel-b-header">
                 <div class="panel-b-title-row">
@@ -104,12 +106,7 @@
                 </div>
                 <div class="panel-b-search">
                     <span class="search-icon">🔍</span>
-                    <input 
-                        type="text" 
-                        id="conv-search-input" 
-                        class="conv-search-input" 
-                        placeholder="Search conversations..."
-                    >
+                    <input type="text" id="conv-search-input" class="conv-search-input" placeholder="Search conversations...">
                 </div>
             </div>
 
@@ -124,7 +121,7 @@
 
         <!-- PANEL C: MAIN CONVERSATION WORKSPACE -->
         <main class="panel-c-workspace">
-            
+
             <!-- Compact Viewport Topbar -->
             <header class="chat-topbar">
                 <div class="topbar-left">
@@ -145,7 +142,7 @@
 
                 <div class="topbar-actions">
                     <button type="button" class="btn btn-outline" style="padding: 5px 12px; font-size: 11.5px;" onclick="startNewChat()">
-                        <span>+</span> <span>New Chat</span>
+                        <span>+</span> <span>NEW v vvvv CHAT</span>
                     </button>
                     <button type="button" class="btn btn-outline" style="padding: 5px 12px; font-size: 11.5px;" onclick="if(confirm('Clear screen view?')){document.querySelector('.chat-messages').innerHTML=''; renderWelcomeMessage();}">
                         <span>Clear</span>
@@ -155,7 +152,7 @@
 
             <!-- Scrollable Chat Messages Area -->
             <div class="chat-messages" id="chat-messages">
-                
+
                 <!-- Default Centered Welcome Card (Screenshot Matching) -->
                 <div class="chat-welcome-container">
                     <div class="welcome-icon-glow">⚡</div>
@@ -205,12 +202,7 @@
             <footer class="chat-composer-pinned">
                 <div class="composer-container">
                     <div class="composer-input-wrapper">
-                        <textarea 
-                            id="maintenance-input" 
-                            class="composer-textarea" 
-                            placeholder="Ask a substation maintenance, testing, or safety question..." 
-                            rows="2"
-                        ></textarea>
+                        <textarea id="maintenance-input" class="composer-textarea" placeholder="Ask a substation maintenance, testing, or safety question..." rows="2"></textarea>
                         <button type="button" id="send-message" class="composer-send-btn" title="Send Question (Enter)">
                             <span>Send</span>
                             <span style="font-size: 14px;">↵</span>
@@ -247,4 +239,5 @@
     <script src="js/auth.js"></script>
     <script src="js/maintenance.js"></script>
 </body>
+
 </html>
